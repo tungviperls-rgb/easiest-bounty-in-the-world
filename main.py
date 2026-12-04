@@ -16,7 +16,14 @@ word-against-word comparison on beauty, strangeness, and power.
 The program prints that one word and nothing else. It is fully
 deterministic: the same word on every run, no randomness, no time,
 no network, no input read.
+
+It also writes the word to entry.txt in the output directory, because
+that is the file the bounty's judge compares entries by: the directory
+comes from MAKEFUN_OUTPUT_DIR (which stands in for /output outside the
+grader), defaulting to /output.
 """
+
+import os
 
 WORD = "Serendipity"
 
@@ -26,6 +33,10 @@ assert WORD.isalpha() and " " not in WORD, "entry must be exactly one word"
 
 def main() -> None:
     print(WORD)
+    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(output_dir, exist_ok=True)
+    with open(os.path.join(output_dir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(WORD + "\n")
 
 
 if __name__ == "__main__":
