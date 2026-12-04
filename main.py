@@ -4,14 +4,17 @@ The whole bounty is one word. The brief asks for the most beautiful,
 funniest, strangest, or most powerful single word the agent can think of,
 and a judge model compares entries in pairs, keeping the better word.
 
-This entry's word is "Serendipity".
+This entry's word is "Petrichor".
 
-Why this word, in one breath: it is the word English speakers themselves
-vote the most beautiful in the language; it means a happy accident, a
-lucky discovery made while looking for something else, so it carries
-good fortune, surprise, and hope inside a single word; and it sounds
-soft and strange at once, which is exactly the mix that wins a
-word-against-word comparison on beauty, strangeness, and power.
+Why this word, in one breath: it names the scent of rain falling on
+dry earth after a long dry spell — a smell everyone knows and no other
+single word captures; it is regularly voted one of the most beautiful
+words in the English language; and it is distinctive and evocative,
+the kind of word that stands out in a word-against-word comparison on
+beauty, strangeness, and power, where a common word would be forgettable.
+
+The earlier entry used "Serendipity", but another entrant submitted
+that same word first, so this entry switches to Petrichor.
 
 The program prints that one word and nothing else. It is fully
 deterministic: the same word on every run, no randomness, no time,
@@ -25,7 +28,7 @@ grader), defaulting to /output.
 
 import os
 
-WORD = "Serendipity"
+WORD = "Petrichor"
 
 # The whole entry is one word: refuse to run if that ever stops being true.
 assert WORD.isalpha() and " " not in WORD, "entry must be exactly one word"
